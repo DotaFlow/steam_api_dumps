@@ -449,9 +449,9 @@
       "posterid": "0",
       "headline": " Minor Update - 11-30-2026",
       "posttime": 1796052223,
-      "updatetime": 1796052369,
-      "body": "[p]- Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss[/p][p]- Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s[/p][p]- Unstable Rift: The trailing team no longer gains resists while near the rift[/p][p][/p]",
-      "commentcount": 5,
+      "updatetime": 1796052887,
+      "body": "[p]- Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss[/p][p]- Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s[/p][p]- Unstable Rift: The trailing team no longer gains resists [/p][p][/p]",
+      "commentcount": 13,
       "tags": [
         "patchnotes"
       ],
@@ -459,14 +459,14 @@
       "hidden": 0,
       "forum_topic_id": "567052724594545221",
       "event_gid": "680768104678034212",
-      "voteupcount": 9,
-      "votedowncount": 0,
+      "voteupcount": 28,
+      "votedowncount": 1,
       "ban_check_result": 0,
       "banned": 0,
       "body_array": [
         "[p]- Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
         "[p]- Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s",
-        "[p]- Unstable Rift: The trailing team no longer gains resists while near the rift"
+        "[p]- Unstable Rift: The trailing team no longer gains resists "
       ]
     },
     "published": 1,
@@ -477,7 +477,7 @@
     "follower_count": 0,
     "ignore_count": 0,
     "forum_topic_id": "567052724594545221",
-    "rtime32_last_modified": 1796052369,
+    "rtime32_last_modified": 1796052888,
     "news_post_gid": "0",
     "rtime_mod_reviewed": 0,
     "featured_app_tagid": 0,
@@ -486,8 +486,8 @@
     "build_branch": "",
     "unlisted": 0,
     "rtime_created": 1796051204,
-    "votes_up": 0,
-    "votes_down": 0,
+    "votes_up": 24,
+    "votes_down": 1,
     "comment_type": "ForumTopic",
     "gidfeature": "4431066036850502634",
     "gidfeature2": "567052724594545221",
