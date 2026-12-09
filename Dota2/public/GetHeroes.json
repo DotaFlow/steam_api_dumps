@@ -635,9 +635,14 @@
         "name": "npc_dota_hero_largo",
         "id": 155,
         "localized_name": "Largo"
+      },
+      {
+        "name": "npc_dota_hero_bex",
+        "id": 150,
+        "localized_name": "Bex & Bogg"
       }
     ],
     "status": 200,
-    "count": 127
+    "count": 128
   }
 }
