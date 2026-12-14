@@ -1123,5 +1123,10 @@
     "date": 1797238122,
     "old_version": 6263,
     "new_version": 6265
+  },
+  {
+    "date": 1797250332,
+    "old_version": 6265,
+    "new_version": 6266
   }
 ]
