@@ -1,5 +1,5 @@
 {
-  "changenumber": 42374405,
+  "changenumber": 42407476,
   "missingToken": false,
   "appinfo": {
     "appid": "570",
@@ -500,7 +500,7 @@
       "373301": {
         "manifests": {
           "public": {
-            "gid": "869974345932786049",
+            "gid": "7708809545371997801",
             "size": "5727405155",
             "download": "3647418000"
           }
@@ -525,9 +525,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "7012574899592802631",
+            "gid": "8537018198109074422",
             "size": "691980584",
-            "download": "204480064"
+            "download": "204480032"
           }
         }
       },
@@ -537,9 +537,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "7666527380856153559",
+            "gid": "3223256822390270242",
             "size": "658803837",
-            "download": "302861488"
+            "download": "302861456"
           }
         }
       },
@@ -558,9 +558,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "970877373367172726",
-            "size": "815843323",
-            "download": "329692448"
+            "gid": "8643615324843229219",
+            "size": "815842875",
+            "download": "329686752"
           }
         }
       },
@@ -609,7 +609,7 @@
         "dlcappid": "313250",
         "manifests": {
           "public": {
-            "gid": "7471770238195467819",
+            "gid": "9039724323901248875",
             "size": "6074256814",
             "download": "1654086608"
           }
@@ -719,9 +719,9 @@
       "workshopdepot": "570",
       "branches": {
         "public": {
-          "buildid": "27492200",
-          "timeupdated": "1797561507",
-          "timebuildupdated": "1797560904"
+          "buildid": "27511592",
+          "timeupdated": "1797616044",
+          "timebuildupdated": "1797615641"
         }
       },
       "privatebranches": "1",
