@@ -1,5 +1,5 @@
 {
-  "changenumber": 42569701,
+  "changenumber": 42578454,
   "missingToken": false,
   "appinfo": {
     "appid": "570",
@@ -500,9 +500,9 @@
       "373301": {
         "manifests": {
           "public": {
-            "gid": "1532374292998703399",
+            "gid": "2332811721705454278",
             "size": "5724623014",
-            "download": "3647700944"
+            "download": "3647700960"
           }
         }
       },
@@ -525,9 +525,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "773264591915930636",
+            "gid": "2261859951444946771",
             "size": "691982632",
-            "download": "204501296"
+            "download": "204477728"
           }
         }
       },
@@ -537,9 +537,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "5738586527639609972",
+            "gid": "5704116091753306583",
             "size": "658803845",
-            "download": "302867312"
+            "download": "302867936"
           }
         }
       },
@@ -558,9 +558,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "2846930742037868845",
-            "size": "815843803",
-            "download": "329688800"
+            "gid": "7867407404078977034",
+            "size": "815844315",
+            "download": "329679328"
           }
         }
       },
@@ -609,9 +609,9 @@
         "dlcappid": "313250",
         "manifests": {
           "public": {
-            "gid": "5551136081671457516",
-            "size": "6074256898",
-            "download": "1654086832"
+            "gid": "1952453473431591496",
+            "size": "6074257410",
+            "download": "1654087392"
           }
         }
       },
@@ -719,9 +719,9 @@
       "workshopdepot": "570",
       "branches": {
         "public": {
-          "buildid": "27607508",
-          "timeupdated": "1797974728",
-          "timebuildupdated": "1797971288"
+          "buildid": "27613827",
+          "timeupdated": "1797991845",
+          "timebuildupdated": "1797991128"
         }
       },
       "privatebranches": "1",
