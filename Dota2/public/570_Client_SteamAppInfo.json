@@ -1,5 +1,5 @@
 {
-  "changenumber": 42581383,
+  "changenumber": 42610264,
   "missingToken": false,
   "appinfo": {
     "appid": "570",
@@ -500,7 +500,7 @@
       "373301": {
         "manifests": {
           "public": {
-            "gid": "3955813692563820480",
+            "gid": "3791671067747035061",
             "size": "5711628175",
             "download": "3644908624"
           }
@@ -525,9 +525,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "6712168986940816504",
-            "size": "691982632",
-            "download": "204478560"
+            "gid": "1199963480698965664",
+            "size": "691982120",
+            "download": "204496544"
           }
         }
       },
@@ -537,9 +537,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "3856592820034402524",
-            "size": "658803845",
-            "download": "302868784"
+            "gid": "3803831323795167439",
+            "size": "658803853",
+            "download": "302869728"
           }
         }
       },
@@ -558,9 +558,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "4207556717789390328",
-            "size": "815844379",
-            "download": "329691040"
+            "gid": "9005563861344659411",
+            "size": "815843867",
+            "download": "329679520"
           }
         }
       },
@@ -609,7 +609,7 @@
         "dlcappid": "313250",
         "manifests": {
           "public": {
-            "gid": "6171977691643213160",
+            "gid": "4967466676499932906",
             "size": "6074257410",
             "download": "1654087392"
           }
@@ -719,9 +719,9 @@
       "workshopdepot": "570",
       "branches": {
         "public": {
-          "buildid": "27616023",
-          "timeupdated": "1797998635",
-          "timebuildupdated": "1797998455"
+          "buildid": "27633763",
+          "timeupdated": "1798057215",
+          "timebuildupdated": "1798056935"
         }
       },
       "privatebranches": "1",
